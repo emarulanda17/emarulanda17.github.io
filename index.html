@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tramo</title>
+<meta name="description" content="Tramo is a personal budgeting app that tracks spending by pay period.">
+<style>
+  :root { --ink: #0F1B3D; --muted: #56627C; --line: #E8DDD2; --bg: #FBF7F2; --accent: #E8603C; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #F3EEE7; --muted: #A9B0C0; --line: #2A3352; --bg: #0F1B3D; --accent: #FF8A66; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 72px 20px 48px; }
+  .mark { width: 40px; height: 40px; border-radius: 12px; background: var(--accent); margin-bottom: 28px; }
+  h1 { font-size: 40px; line-height: 1.1; margin: 0 0 12px; letter-spacing: -0.02em; }
+  .lead { font-size: 20px; color: var(--muted); margin: 0 0 40px; }
+  h2 { font-size: 17px; margin: 36px 0 8px; }
+  p, li { color: var(--ink); }
+  ul { padding-left: 20px; margin: 0; }
+  li { margin: 6px 0; }
+  a { color: var(--accent); }
+  footer { border-top: 1px solid var(--line); margin-top: 56px; padding-top: 20px; font-size: 15px; color: var(--muted); }
+  footer a { margin-right: 20px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark" aria-hidden="true"></div>
+  <h1>Tramo</h1>
+  <p class="lead">A personal budgeting app that tracks spending pay period by pay period.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Reads the purchase and payment notifications your bank emails you (read-only), so purchases are logged without typing them in.</li>
+    <li>Splits your income into a budget by category for each pay period and shows what's left.</li>
+    <li>Tracks savings goals and estimates what you need to save for retirement.</li>
+  </ul>
+
+  <h2>Who it's for</h2>
+  <p>Tramo is a private project. It runs on its developer's own computer for their own finances. It isn't offered as a public service and can't be downloaded.</p>
+
+  <footer>
+    <a href="privacy.html">Privacy policy</a>
+    <a id="contact" href="https://github.com/">Contact</a>
+    <span>© 2026</span>
+  </footer>
+</main>
+<script>
+  // user.github.io → github.com/user, so the page needs no hard-coded name.
+  var h = location.hostname, m = h.match(/^([^.]+)\.github\.io$/i);
+  if (m) document.getElementById('contact').href = 'https://github.com/' + m[1];
+</script>
+</body>
+</html>

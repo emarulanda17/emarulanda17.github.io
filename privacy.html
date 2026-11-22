@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tramo Privacy Policy</title>
+<meta name="description" content="How Tramo handles Gmail and financial data.">
+<style>
+  :root { --ink: #0F1B3D; --muted: #56627C; --line: #E8DDD2; --bg: #FBF7F2; --accent: #E8603C; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #F3EEE7; --muted: #A9B0C0; --line: #2A3352; --bg: #0F1B3D; --accent: #FF8A66; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 56px 20px 48px; }
+  .back { font-size: 15px; }
+  h1 { font-size: 34px; line-height: 1.15; margin: 24px 0 6px; letter-spacing: -0.02em; }
+  .date { color: var(--muted); margin: 0 0 32px; }
+  h2 { font-size: 18px; margin: 36px 0 8px; }
+  ul { padding-left: 20px; margin: 0; }
+  li { margin: 6px 0; }
+  a { color: var(--accent); }
+  footer { border-top: 1px solid var(--line); margin-top: 56px; padding-top: 20px; font-size: 15px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="./">← Tramo</a>
+  <h1>Privacy policy</h1>
+  <p class="date">Effective November 22, 2026</p>
+
+  <p>Tramo is a personal budgeting app used only by its developer. This page explains what it reads, where that information is kept and who can see it.</p>
+
+  <h2>What Tramo reads from Google</h2>
+  <ul>
+    <li>Tramo asks for read-only access to Gmail (the <code>gmail.readonly</code> permission).</li>
+    <li>It searches only for purchase and payment notifications from your banks, and reads the amount, merchant, card and date in them.</li>
+    <li>It can't send, delete, label or change any email.</li>
+  </ul>
+
+  <h2>Where your information is kept</h2>
+  <ul>
+    <li>Transactions, budgets and settings are saved in a database on your own computer. They aren't uploaded to any server run by the developer.</li>
+    <li>When you open Tramo on your own phone, it connects to your computer over an encrypted private network, and your browser may keep a copy of your settings on that phone.</li>
+    <li>The Gmail sign-in token is saved on the same computer and is used only to fetch new bank emails.</li>
+  </ul>
+
+  <h2>Who it's shared with</h2>
+  <ul>
+    <li>Nobody. Tramo doesn't sell, share or transfer your information, show ads or use analytics.</li>
+    <li>To show the dollar exchange rate, Tramo requests the public rate from datos.gov.co. No personal information is sent with that request.</li>
+    <li>The app's pages load fonts from Google Fonts, which sees your device's IP address as with any website.</li>
+  </ul>
+
+  <h2>Google API data</h2>
+  <p>Tramo's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Gmail data is used only to show you your own transactions in Tramo. It isn't used for advertising or to train AI models, and no person reads it.</p>
+
+  <h2>Removing access and deleting data</h2>
+  <ul>
+    <li>You can remove Tramo's access to Gmail at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li>Deleting the app's database and sign-in file from your computer removes everything Tramo has stored.</li>
+  </ul>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+  <footer>
+    Questions: <a id="contact" href="https://github.com/">contact the developer on GitHub</a>
+  </footer>
+</main>
+<script>
+  var h = location.hostname, m = h.match(/^([^.]+)\.github\.io$/i);
+  if (m) document.getElementById('contact').href = 'https://github.com/' + m[1];
+</script>
+</body>
+</html>
